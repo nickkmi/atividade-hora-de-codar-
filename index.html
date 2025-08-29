@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atividade Hora de Codar!</title>
+    <script>
+      // Escreva um programa que crie uma variável chamada "nome_do_carro" e atribua-a um valor "Fusca". Exiba-a ao usuário.
+      var nome_do_carro = "Fusca";
+      alert(nome_do_carro);
+
+      // Escreva um programa em que o usuário informe o seu nome e exiba a mensagem "Olá, [NomeDoUsuario]".
+      var nome = prompt("Informe seu nome: ");
+      alert("Olá, " + nome);
+
+      // Escreva um programa em que o usuário informe o seu nome e em seguida o programa perguntará a idade do usuário. Agora o programa deve exibir a mensagem "Olá, [NomeDoUsuario], sua idade é [idade]".
+      var nome = prompt("Informe seu nome: ");
+      var idade = parseInt(prompt("Informe sua idade"));
+      alert("Olá, " + nome + ", sua idade é " + idade + " anos.");
+
+      // Considerando a figura abaixo, escreva um programa para cada forma que calcule e exiba em tela cada uma de suas respectivas áreas. O usuário irá informar os valores de cada variável.
+
+      // Retângulo
+
+      var baseRetangulo = parseInt(prompt("Informe a base do Retângulo: "));
+      var alturaRetangulo = parseInt(prompt("Informe a altura do Retângulo: "));
+      alert("A área do retângulo é: " + baseRetangulo * alturaRetangulo);
+
+      // Quadrado
+      var ladoQuadrado = parseInt(prompt("Informe o valor do lado do quadrado: "));
+      alert("A área do quadrado é igual a " + ladoQuadrado ** 2);
+
+      // Losango
+      var diagonalMaior = parseInt(prompt("Informe o valor da diagonal maior do losango: "));
+      var diagonalMenor = parseInt( prompt("Informe o valor da diagonal menor do losango: "));
+      alert("O valor da área do losango é igual a " + (diagonalMaior * diagonalMenor) / 2);
+
+      // Trapézio
+      var baseMaior = parseInt(prompt("Informe o valor da base maior do trapézio: "));
+      var baseMenor = parseInt(prompt("Informe o valor da base menor do trapézio: "));
+      var altura = parseInt(prompt("Informe o valor da altura do trapézio: "));
+      alert("O valor da área do trapézio é igual a " + ((baseMaior + baseMenor) * altura) / 2);
+
+      // Paralelogramo
+      var basePara = parseInt(prompt("Informe o valor da base do paralelogramo: "));
+      var alturaPara = parseInt(prompt("Informe o valor da altura do paralelogramo: "));
+      alert("O valor da área do paralelogramo é igual a " + basePara * alturaPara);
+
+      // Triângulo
+      var baseTri = parseInt(prompt("Informe o valor da base do triângulo: "));
+      var alturaTri = parseInt(prompt("Informe o valor da altura do triângulo: "));
+      alert("O valor da área do triângulo é igual a " + (baseTri * alturaTri) / 2);
+      
+      // Círculo
+      var pi = 3.14;
+      var raio = parseInt(prompt("Digite o valor do raio: "));
+      alert("O valor da área do círculo é igual a " + pi * raio ** 2);
+    </script>
+  </head>
+  <body></body>
+</html>
